@@ -27,7 +27,7 @@ tar -xzf "wg-stream-proxy_${v}_${t}.tar.gz" wg-stream-proxy
 
 - `sha256sum -c` checks the download; `gh attestation verify` checks that this repository's GitHub Actions workflow built it.
 - macOS: the binary is not signed or notarized (no Apple developer account). Gatekeeper blocks a file downloaded with a browser until you run `xattr -d com.apple.quarantine wg-stream-proxy`; downloads with `curl` or `gh` are not quarantined.
-- Without a release binary (another platform, an unreleased commit): build from source (`go build ./cmd/wg-stream-proxy`) or install with `go install` (Go 1.27.4 or newer, see `go.mod`).
+- Without a release binary (another platform, an unreleased commit): build from source (`go build ./cmd/wg-stream-proxy`) or install with `go install` (Go 1.27.5 or newer, see `go.mod`).
 
 <!-- x-release-please-start-version -->
 ```bash

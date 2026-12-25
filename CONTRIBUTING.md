@@ -197,11 +197,11 @@ run() {
   docker run --rm -v "$PWD":"$PWD" -w "$PWD" \
     --user "$(id -u):$(id -g)" -e HOME=/tmp "$@"
 }
-run golang:1.27.4 go vet ./...
-run golang:1.27.4 go test -race ./...
-run golang:1.27.4 go run golang.org/x/vuln/cmd/govulncheck@v1.9.0 ./...
+run golang:1.27.5 go vet ./...
+run golang:1.27.5 go test -race ./...
+run golang:1.27.5 go run golang.org/x/vuln/cmd/govulncheck@v1.9.0 ./...
 run golangci/golangci-lint:v2.15.0 golangci-lint run ./...
-run -e CGO_ENABLED=0 -e GOOS=darwin -e GOARCH=arm64 golang:1.27.4 \
+run -e CGO_ENABLED=0 -e GOOS=darwin -e GOARCH=arm64 golang:1.27.5 \
   go build -o /dev/null ./cmd/wg-stream-proxy
 ```
 
@@ -209,7 +209,7 @@ The player tests need ffmpeg; `go test ./...` skips them. Run them in a
 local throwaway image with ffmpeg:
 
 ```sh
-printf 'FROM golang:1.27.4\nRUN apt-get update && apt-get install -y --no-install-recommends ffmpeg\n' |
+printf 'FROM golang:1.27.5\nRUN apt-get update && apt-get install -y --no-install-recommends ffmpeg\n' |
   docker build -t wsp-player -
 run -e WSP_PLAYER_TESTS=1 wsp-player go test -race ./internal/server/playertest/
 ```
@@ -276,8 +276,8 @@ required checks; a failure does not block merging.
 Locally:
 
 ```sh
-run golang:1.27.4 go test -run '^$' -fuzz '^FuzzRewrite$' -fuzztime 10m \
+run golang:1.27.5 go test -run '^$' -fuzz '^FuzzRewrite$' -fuzztime 10m \
   -fuzzminimizetime 2s ./internal/hls
-run -e WSP_CAPACITY=5m golang:1.27.4 \
+run -e WSP_CAPACITY=5m golang:1.27.5 \
   go test -race -run '^TestCapacity$' -v -timeout 20m ./internal/server/capacitytest
 ```
