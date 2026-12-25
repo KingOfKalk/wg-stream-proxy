@@ -1,5 +1,20 @@
 # Changelog
 
+## [0.6.2](https://github.com/KingOfKalk/wg-stream-proxy/compare/v0.6.1...v0.6.2) (2026-12-25)
+
+
+### Bug Fixes
+
+* **deps:** bump Go from 1.27.4 to 1.27.5 ([#216](https://github.com/KingOfKalk/wg-stream-proxy/issues/216)) ([6192262](https://github.com/KingOfKalk/wg-stream-proxy/commit/6192262d2173d00c49c4b24bb6197d08903b70c3))
+* **deps:** bump golang.org/x/net from 0.63.0 to 0.65.0 ([#212](https://github.com/KingOfKalk/wg-stream-proxy/issues/212)) ([68f24e7](https://github.com/KingOfKalk/wg-stream-proxy/commit/68f24e73d4180b4649b426251081635c03508a56))
+* **deps:** bump golang.org/x/text from 0.44.0 to 0.45.0 ([#210](https://github.com/KingOfKalk/wg-stream-proxy/issues/210)) ([2ae17ee](https://github.com/KingOfKalk/wg-stream-proxy/commit/2ae17ee09500abbd0d728181e1a24d78c4eec33c))
+
+
+### Chores
+
+* **deps:** bump actions/create-github-app-token from 3.4.0 to 3.5.0 ([#214](https://github.com/KingOfKalk/wg-stream-proxy/issues/214)) ([740ab12](https://github.com/KingOfKalk/wg-stream-proxy/commit/740ab12ade43351551b482d6d6137c064f512baa))
+* **deps:** bump googleapis/release-please-action from 5.0.0 to 5.0.4 ([#213](https://github.com/KingOfKalk/wg-stream-proxy/issues/213)) ([178f941](https://github.com/KingOfKalk/wg-stream-proxy/commit/178f941161a8e67073e741abdbacc9fd7ce1dc66))
+
 ## [0.6.1](https://github.com/KingOfKalk/wg-stream-proxy/compare/v0.6.0...v0.6.1) (2026-11-26)
 
 
